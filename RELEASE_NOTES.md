@@ -1,3 +1,30 @@
+# BeeTest 3.0.8
+
+Released 2026-12-19 · Desktop app for macOS and Windows · Tester release
+
+- **Test web games** – BeeTest can click and drag by position on the screen, for games and canvas pages that have no
+  elements to name. With the Automatic locator mode (the default) it finds out by itself whether the application is a
+  game; you can also choose the mode for the project or for one test case.
+- **Development Testing picks more of the right tests** – the tests of every feature that uses the changed code, and the
+  tests the AI, reading the project knowledge, says check a changed behaviour. Coverage says "partly" when test cases
+  of a changed feature have no script yet, and names them.
+- **Failures are judged against the main branch** – a pull request run repeats its failed tests on the main environment,
+  so a test that already failed there is not blamed on the branch, and what only the branch breaks is no longer called
+  flaky. Each failure shows its error.
+- **A check that is not finished is not a pass** – the command line waits while tests keep ending (up to 50 minutes) and
+  then ends with its own exit code, so a pipeline is never green before its tests are done.
+- **Faster, steadier runs** – no more 15-second wait at every sign-in of a branch run, the time of the evidence pictures
+  no longer counts against a test's time limit, a failed test is retried once, and the progress counts every test.
+- **Long runs keep their results** – a run with many pictures no longer ends with an empty report.
+- **Claude account** – an account whose sign-in ended is shown as signed out, with **Sign in again** on its card.
+- **AI knowledge** – one count of what needs you, the same in the menu, the tab and the header; fewer wrong questions.
+- **Fixes** – the floating buttons shrink to a small circle instead of being cut at the edge; open bugs are counted for the project you are in; AI jobs
+  of the installed app find Playwright; BeeTest keeps its Dock icon on macOS; new versions are noticed within the hour.
+- **Quitting** – BeeTest asks before you lose unsaved changes, and on macOS it can be closed and opened again while the Keychain question is waiting.
+- Install steps, system requirements and known limitations are the same as 3.0.0.
+
+**Created by BeeTest**
+
 # BeeTest 3.0.7
 
 Released 2026-11-26 · Desktop app for macOS and Windows · Tester release
